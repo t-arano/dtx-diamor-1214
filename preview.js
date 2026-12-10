@@ -1,6 +1,17 @@
 const form = document.getElementById("preview-form");
 const review = document.getElementById("review");
 
+const video = document.getElementById("scene-video");
+const playButton = document.querySelector(".scenePlay");
+video.controls = false;
+playButton.hidden = false;
+playButton.addEventListener("click", () => {
+  playButton.hidden = true;
+  video.controls = true;
+  video.focus({ preventScroll: true });
+  video.play().catch(() => video.focus({ preventScroll: true }));
+});
+
 form.addEventListener("submit", (event) => {
   event.preventDefault();
   document.getElementById("review-name").textContent =

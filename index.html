@@ -12,8 +12,8 @@
       name="description"
       content="東海医療グループの医療連携型ジム、西田辺店・北堀江店・梅田店・樟葉店がディアモール大阪で無料体験会を共同開催。動作分析の結果に合わせた15分のコンディショニングを体験でき、分析データも持ち帰れます。予約なしでも参加できます。"
     />
-    <link rel="stylesheet" href="style.css" />
-    <script src="preview.js" defer></script>
+    <link rel="stylesheet" href="style.css?v=scene" />
+    <script src="preview.js?v=scene" defer></script>
   </head>
   <body>
     <main>
@@ -73,6 +73,32 @@
           </div>
         </div>
       </section>
+      <section class="scene" id="scene" aria-labelledby="scene-title">
+        <div class="wrap sceneInner">
+          <div>
+            <p class="label">過去の体験会の様子｜ディアモール大阪</p>
+            <h2 id="scene-title">お買い物の合間に、<br />身体のクセをチェック。</h2>
+            <p>
+              会場は円形広場のすぐ横にあるディーズスクエアです。予約なしでお越しの方も、スタッフにお気軽にお声がけください。
+            </p>
+          </div>
+          <div class="scenePlayer">
+            <video
+              id="scene-video"
+              src="images/event-scene.mp4"
+              poster="images/event-hall.webp"
+              aria-label="過去の体験会。ディーズスクエアに並ぶブースで、スタッフが参加者と向き合ってお話しする様子（約9秒・音声なし）"
+              controls
+              playsinline
+              muted
+              preload="none"
+            ></video>
+            <button class="scenePlay" type="button" aria-controls="scene-video" hidden>
+              <span class="scenePill">体験会の様子を見る<small>約9秒</small></span>
+            </button>
+          </div>
+        </div>
+      </section>
       <section class="wrap section" id="experience">
         <div class="sectionTitle">
           <p class="label">ディアモール大阪で体験できること</p>
@@ -110,7 +136,7 @@
           </div>
         </article>
         <p class="note">
-          写真は店舗でのイメージです。15分はコンディショニングの体験時間です。
+          上の2枚は店舗でのイメージ写真です。15分はコンディショニングの体験時間です。
         </p>
         <a class="button experienceBooking" href="#reserve"
           >動作分析と無料体験を予約する</a
